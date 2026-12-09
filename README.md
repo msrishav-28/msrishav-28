@@ -58,16 +58,13 @@ public evidence, not exaggerated production claims.
 
 | Project | What it does | Stack | Status | Link |
 |---|---|---|---|---|
-| ExamSensei | AI mentor and planning workspace for Indian competitive-exam preparation. | React/TanStack Start, FastAPI, Supabase, Gemini | Live prototype | [Repo](https://github.com/msrishav-28/exam-sensei) / [Live](https://exam-sensei.vercel.app/) |
-| CompeteHub | Discovery and tracking platform for hackathons, coding contests, data challenges, and student competitions. | React, Vite, Tailwind, FastAPI, Supabase | Live prototype | [Repo](https://github.com/msrishav-28/compete-hub) / [Live](https://compete-hub-red.vercel.app/) |
-| AI Satellite Monitor | AI-assisted geospatial monitoring platform for AOI, satellite, weather, environmental, and hazard-risk signals. | Next.js, React, FastAPI, Mapbox, Turf, Docker | Prototype / in progress | [Repo](https://github.com/msrishav-28/ai-satellite-monitor) |
-| MediPal | Medication-management PWA with reminders, voice input, OCR-assisted prescription capture, and AI support. | React, TypeScript, Vite, PWA APIs, Gemini, Mistral OCR | Public prototype | [Repo](https://github.com/msrishav-28/medipal) |
-| Nila Shoshsho | Multilingual agriculture advisory concept combining weather, soil, market, and crop-support signals. | React Native, Flask, Node.js, MongoDB, LangChain, Gemini/Groq | Public prototype | [Repo](https://github.com/msrishav-28/nila-shoshsho) |
-| Multidoc | Self-hosted document-intelligence pipeline for PDFs/images, clean Markdown, JSON, and retrieval-ready chunks. | Python, FastAPI, OCR adapters, RAG export formats | Beta / local-first | [Repo](https://github.com/msrishav-28/multi-doc) |
-| StockSage | Financial-analysis prototype using technical indicators, news sentiment, forecasting, and explainable signals. | FastAPI, pandas, yfinance, FinBERT, Redis/Postgres | Prototype | [Repo](https://github.com/msrishav-28/stocksage) |
+| Nila Shoshsho | Multilingual farming app. With Ask Nila, farmers can speak a crop question, review the transcript, and hear the reply. | React Native, Python, Sarvam, Neon/Postgres | Public web beta | [Repo](https://github.com/msrishav-28/nila-shoshsho) / [Web beta](https://nila-shoshsho-pwa.vercel.app/) |
+| Samvaad | English voice practice for interviews, vivas, debates, and presentations, with feedback backed by the session transcript. | Next.js, TypeScript, Supabase, Gnani Speech | Public project | [Repo](https://github.com/msrishav-28/samvaad) |
+| Ninaivosai | Local-first family voice archive with guided interviews, multilingual narration, and browser-encrypted time capsules. | Next.js, TypeScript, Gnani Speech, Upstash Redis, Web Crypto | Public project | [Repo](https://github.com/msrishav-28/ninaivosai) |
+| GridIntel RAG | POWERGRID knowledge assistant with hybrid document retrieval and fallback between AI providers. | React, FastAPI, Convex, LanceDB | Public project | [Repo](https://github.com/msrishav-28/gridintel-rag) |
 | POWERGRID ER-I Dashboard | Internship-style utility-data workspace for forecasting, dashboarding, and infrastructure analytics exploration. | React, Vite, FastAPI, scikit-learn, XGBoost, Prophet, Gemini | Prototype / repo only | [Repo](https://github.com/msrishav-28/power-forecasting) |
-| Deepfake Detection Research | Explanation-guided deepfake detection framework using transformer-based CV models and Grad-CAM-style analysis. | PyTorch, ViT, DeiT, Swin, OpenCV, scikit-learn | Research framework | [Repo](https://github.com/msrishav-28/deepfake-detection-research) |
-| Virtual Cell Challenge | Research/competition pipeline for perturbation-response prediction with leakage-aware evaluation and ML baselines. | PyTorch, GNNs, transformers, AnnData, scikit-learn | Research pipeline | [Repo](https://github.com/msrishav-28/virtual-cell-challenge) |
+| ExamSensei | AI mentor and planning workspace for Indian competitive-exam preparation. | React/TanStack Start, FastAPI, Supabase, Gemini | Live prototype | [Repo](https://github.com/msrishav-28/exam-sensei) / [Live](https://exam-sensei.vercel.app/) |
+| Wunder Fund Forecasting | Causal GRU ensemble for market-state forecasting, with reproducible baselines and a separate holdout evaluation. | Python, PyTorch, scikit-learn | Research project | [Repo](https://github.com/msrishav-28/wunder-fund-market-state-forecasting) |
 
 ---
 
