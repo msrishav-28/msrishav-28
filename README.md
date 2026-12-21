@@ -5,8 +5,8 @@
 <h1 align="center">M S Rishav Subhin</h1>
 
 <p align="center">
-  <strong>AI/ML Engineer | Full-Stack Builder | ECE-AI&amp;ML Student</strong><br />
-  <code>Bengaluru, India</code> <code>Christ University | B.Tech ECE with AI &amp; ML | Expected May 2027</code>
+  <strong>Applied ML &amp; Software Engineering | CHRIST B.Tech ’28</strong><br />
+  <code>Bengaluru, India</code> <code>Christ University | B.Tech ECE with AI &amp; ML | Expected May 2028</code>
 </p>
 
 <p align="center">
@@ -59,10 +59,12 @@ public evidence, not exaggerated production claims.
 | Project | What it does | Stack | Status | Link |
 |---|---|---|---|---|
 | Nila Shoshsho | Multilingual farming app. With Ask Nila, farmers can speak a crop question, review the transcript, and hear the reply. | React Native, Python, Sarvam, Neon/Postgres | Public web beta | [Repo](https://github.com/msrishav-28/nila-shoshsho) / [Web beta](https://nila-shoshsho-pwa.vercel.app/) |
-| Samvaad | English voice practice for interviews, vivas, debates, and presentations, with feedback backed by the session transcript. | Next.js, TypeScript, Supabase, Gnani Speech | Public project | [Repo](https://github.com/msrishav-28/samvaad) |
+| Samvaad | English voice practice for interviews, vivas, debates and presentations, with feedback checked against the final transcript. | Next.js, TypeScript, Supabase, Gnani Speech | Hosted landing page and sample scorecard | [Repo](https://github.com/msrishav-28/samvaad) / [Preview](https://samvaad-pied.vercel.app/) |
 | Ninaivosai | Local-first family voice archive with guided interviews, multilingual narration, and browser-encrypted time capsules. | Next.js, TypeScript, Gnani Speech, Upstash Redis, Web Crypto | Public project | [Repo](https://github.com/msrishav-28/ninaivosai) |
-| GridIntel RAG | POWERGRID knowledge assistant with hybrid document retrieval and fallback between AI providers. | React, FastAPI, Convex, LanceDB | Public project | [Repo](https://github.com/msrishav-28/gridintel-rag) |
-| POWERGRID ER-I Dashboard | Internship-style utility-data workspace for forecasting, dashboarding, and infrastructure analytics exploration. | React, Vite, FastAPI, scikit-learn, XGBoost, Prophet, Gemini | Prototype / repo only | [Repo](https://github.com/msrishav-28/power-forecasting) |
+| GridIntel (POWERGRID SmartOps) | Document assistant with hybrid search, OCR and page- or row-level citations. | FastAPI, LanceDB | Hosted sign-in; upload and chat require a running backend | [Repo](https://github.com/msrishav-28/gridintel-rag) / [Hosted frontend](https://gridintel-smartops.vercel.app/) |
+| POWERGRID ER-I Dashboard | Internship prototype for regional demand forecasting, outage analysis and asset monitoring. | React, TypeScript, FastAPI, PostgreSQL | Public dashboard snapshots; live inference not verified | [Repo](https://github.com/msrishav-28/power-forecasting) / [Dashboard](https://power-forecasting.vercel.app/dashboard/grid) |
+| BookmarkOS | Single-owner X bookmark workspace with a role board and hybrid keyword/semantic search. | Next.js, TypeScript, PostgreSQL, pgvector | Hosted landing page; X sync requires configuration | [Repo](https://github.com/msrishav-28/bookmark-os) / [Preview](https://bookmark-os-self.vercel.app/) |
+| Novus | Interactive globe for exploring satellite imagery and environmental data. | React, TypeScript, Three.js | Public project | [Repo](https://github.com/msrishav-28/Novus) |
 | ExamSensei | AI mentor and planning workspace for Indian competitive-exam preparation. | React/TanStack Start, FastAPI, Supabase, Gemini | Live prototype | [Repo](https://github.com/msrishav-28/exam-sensei) / [Live](https://exam-sensei.vercel.app/) |
 | Wunder Fund Forecasting | Causal GRU ensemble for market-state forecasting, with reproducible baselines and a separate holdout evaluation. | Python, PyTorch, scikit-learn | Research project | [Repo](https://github.com/msrishav-28/wunder-fund-market-state-forecasting) |
 
@@ -72,9 +74,9 @@ public evidence, not exaggerated production claims.
 
 | Signal | Domain | What I worked on |
 |---|---|---|
-| DRDO - CVRDE, Avadi/Chennai | Fault prediction / power systems | AVR system analysis and fault prediction for combat-vehicle power systems, including dataset generation and fault-prediction algorithm testing on healthy and faulty system data. |
+| DRDO - CVRDE, Avadi/Chennai | Fault-prediction research | Generated simulated data and evaluated a model on healthy and faulty behavior. |
 | IEEE Computer Society Bangalore Chapter | Computer vision / deepfake detection | Built an explanation-guided deepfake detection framework using transformer-based computer vision models and Grad-CAM-style interpretability. |
-| IIM ATM 2025, IIT Hyderabad | Materials ML | Poster presentation on data-driven ballistic property prediction of ceramic armor materials using compositional descriptors and predictive modeling. |
+| IIM ATM 2025, IIT Hyderabad | Materials ML | Represented CHRIST University and co-presented a poster on machine learning for materials science. |
 | Power Grid Corporation of India Limited, RHQ Patna, ER-I | IT / infrastructure | IT Department internship exposure around infrastructure and utility-data workflows, April 2026 to May 2026. |
 
 ---
@@ -159,8 +161,7 @@ public evidence, not exaggerated production claims.
 
 ## > contact.channels ![contact open](https://img.shields.io/badge/contact-open-00FF41?style=flat-square&labelColor=0D1117&color=00FF41)
 
-Open to internships, research collaborations, AI/full-stack projects, hackathon builds,
-and serious builder conversations.
+Seeking remote or on-site internships in applied ML, computer vision, research engineering, and backend or full-stack software. Based in Bengaluru.
 
 | Channel | Link |
 |---|---|
